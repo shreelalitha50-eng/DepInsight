@@ -187,3 +187,5 @@ The test configuration is defined in `backend/pyproject.toml`.
 ## Project Status
 
 This repository is under active development. Features and implementation details may change as development progresses.
+Local Git setup verified by Shree Lalitha.
+Project setup and Git workflow verified by Shree Lalitha.
